@@ -1,0 +1,5 @@
+[![make.fun · u-jefflie-two-sentence-ai-horror-6a5a2df9](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/tanakatsu33/ai-horror-two-sentence-repo/rank.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/tanakatsu33/ai-horror-two-sentence-repo/reward.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+
+A two-sentence AI horror story about a deleted agent and an account left open. Run `main.ts` with Node.js 22 to write the validated 176-character story to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default: `/output`), without a trailing newline.
